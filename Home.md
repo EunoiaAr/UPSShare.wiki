@@ -1,6 +1,6 @@
-##Welcome to the UPSShare wiki!
+## Welcome to the UPSShare wiki!
 
-##Overview 
+## Overview 
 **UPSShare** is a system that allows to share one UPS device among several computers.
 The goal is allow all computers participating in the share to shutdown or hibernate before going off power.
 
